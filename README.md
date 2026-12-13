@@ -11,6 +11,7 @@ Scenovyr uses Python, Blender, and FFmpeg to build procedural scenes, preview th
 ## Other work
 
 - **[Floor Is Lava](https://github.com/wilson-swe/floor-is-lava)** — A TypeScript multiplayer browser game with public and private rooms. The server runs the simulation; the browser renders it. Built for a [Handshake challenge](https://floor-is-lava.wilsonjosea98.workers.dev/about.html?lang=en).
+- **[Distribution System](https://github.com/wilson-swe/distribution-system)** — A delivery logistics prototype that helps drivers group packages by vehicle zone and track which packages have been delivered.
 - **Open-source issue reporting** — I [filed an upstream Gentle AI bug report](https://github.com/Gentleman-Programming/gentle-ai/issues/6408) about a review workflow that hit its context limit despite earlier approvals.
 
 If you try Signal Bench and run into something unexpected, [open an issue](https://github.com/wilson-swe/scenovyr/issues) with your tool versions and the step that failed.
