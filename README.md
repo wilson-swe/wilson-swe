@@ -1,17 +1,25 @@
 # Wilson
 
-I’m a software engineering student at Western Governors University (WGU) seeking a software engineering internship. My current focus is Scenovyr, an open-source 3D video production engine.
+I study software engineering at Western Governors University (WGU). I’m looking for a **software engineering internship**, especially in backend systems or AI infrastructure.
 
-## [Scenovyr](https://github.com/wilson-swe/scenovyr)
+## If I change one shot, why render the other four?
 
-Scenovyr uses Python, Blender, and FFmpeg to build procedural scenes, preview them locally, and render short videos. A final render requires approval of the exact preview the operator inspected, so a changed preview has to be reviewed again.
+I added selective rendering to [Scenovyr](https://github.com/wilson-swe/scenovyr), my open-source 3D video engine. Python checks which shots are safe to reuse, Blender renders the rest, and FFmpeg assembles the video.
 
-[Try Signal Bench](https://github.com/wilson-swe/scenovyr#quickstart-reproduce-the-signal-bench-demo) · [Read the architecture](https://github.com/wilson-swe/scenovyr/blob/main/ARCHITECTURE.md) · [View the alpha release](https://github.com/wilson-swe/scenovyr/releases/tag/v0.1.0-alpha)
+Reusing four shots cut median end-to-end time from **6.28 s to 1.56 s** in a [five-shot benchmark](https://github.com/wilson-swe/scenovyr/blob/main/benchmarks/phase20/RESULTS.md) on an M1 Pro. The decoded video and audio matched a full render in all five comparisons.
 
-## Other work
+<p align="center">
+  <a href="https://github.com/wilson-swe/scenovyr#quickstart-reproduce-the-signal-bench-demo"><img src="https://raw.githubusercontent.com/wilson-swe/scenovyr/main/docs/media/signal-bench-hero.jpg" width="480" alt="Signal Bench: a teal instrument console with an illuminated dial, rendered in Scenovyr"></a><br>
+  <sub>Signal Bench · <a href="https://github.com/wilson-swe/scenovyr#quickstart-reproduce-the-signal-bench-demo">Render this scene locally</a></sub>
+</p>
 
-- **[Floor Is Lava](https://github.com/wilson-swe/floor-is-lava)** — A TypeScript multiplayer browser game with public and private rooms. The server runs the simulation; the browser renders it. Built for a [Handshake challenge](https://floor-is-lava.wilsonjosea98.workers.dev/about.html?lang=en).
-- **[Distribution System](https://github.com/wilson-swe/distribution-system)** — A delivery logistics prototype that helps drivers group packages by vehicle zone and track which packages have been delivered.
-- **Open-source issue reporting** — I [filed an upstream Gentle AI bug report](https://github.com/Gentleman-Programming/gentle-ai/issues/6408) about a review workflow that hit its context limit despite earlier approvals.
+## More projects you can try
 
-If you try Signal Bench and run into something unexpected, [open an issue](https://github.com/wilson-swe/scenovyr/issues) with your tool versions and the step that failed.
+- **[BrechasRD](https://brechasrd.com)** · A public registry of digital threats in the Dominican Republic. I keep unconfirmed reports separate from incidents readers can verify against public sources. [Astro & TypeScript source](https://github.com/wilson-swe/brechasrd)
+- **[Sparktrips](https://sparktrips.org/)** · Drivers can find packages by vehicle zone and see delivery updates live. [Express & Server-Sent Events](https://github.com/wilson-swe/Sparktrips)
+- **[Floor Is Lava](https://floor-is-lava.wilsonjosea98.workers.dev/)** · A multiplayer browser game. The server decides who survives each round; the browser draws it. [TypeScript & Cloudflare Workers](https://github.com/wilson-swe/floor-is-lava)
+
+## Two timing bugs I chased upstream
+
+- **[Relay #2490](https://github.com/AgentWorkforce/relay/pull/2490) · Merged** — Three tests passed in sequence but failed in parallel. I fixed the tests by waiting for the receiver to finish writing its receipt, without changing production code.
+- **[Gentle Shell #4083](https://github.com/Gentleman-Programming/gentle-shell/pull/4083) · Proposed** — The client gave up after 30 seconds on a review status check that could take 120. I proposed giving it five seconds beyond the provider’s deadline.
