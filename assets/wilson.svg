@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title">
+  <title id="title">Wilson — Backend systems &amp; AI infrastructure</title>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#151e26"/>
+      <stop offset="1" stop-color="#0c131a"/>
+    </linearGradient>
+    <radialGradient id="spill" cx="978" cy="130" r="168" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#278c78" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#278c78" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="258" rx="23" fill="url(#panel)" stroke="#34454e" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="256" rx="22" fill="url(#spill)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="64" y="136" fill="#f6f0e6" font-size="124" font-weight="700" letter-spacing="-5">Wilson</text>
+    <text x="70" y="198" fill="#9ac8c7" font-size="43">Backend systems &amp; AI infrastructure</text>
+  </g>
+
+  <g transform="translate(978 130)" fill="none" stroke-linecap="round">
+    <path d="M-98-38C-82-76-47-98-7-99C12-100 30-96 45-89 M63-78C91-61 106-31 104 1C103 12 101 22 97 31" stroke="#408d81" stroke-width="3.5"/>
+    <path d="M-101 13C-98 1-97-10-94-21C-83-60-48-83-9-84C35-86 75-61 86-23C96 11 83 43 62 69" stroke="#58ab9a" stroke-width="4"/>
+    <path d="M-91 40C-85 26-83 12-81-3C-77-38-55-61-22-67 M-4-69C34-70 65-46 72-14C76 3 74 18 68 32 M60 48C51 65 39 80 24 92" stroke="#69c6b1" stroke-width="4.2"/>
+    <path d="M-78 62C-72 47-68 32-67 16C-66-2-66-14-57-28C-46-45-27-53-6-53C24-54 48-35 55-10C62 17 47 44 31 62C20 74 9 81-3 86" stroke="#71d6bf" stroke-width="4.6"/>
+    <path d="M-64 77C-52 56-51 36-51 12C-51-13-36-35-12-37C12-39 34-25 40-5C46 15 32 35 17 49C6 60-6 65-18 67" stroke="#91e9d2" stroke-width="4.6"/>
+    <path d="M-49 89C-38 73-35 53-35 29C-35 9-36-5-25-15C-11-28 14-23 22-8C30 7 18 23 7 30C1 34-5 36-11 35" stroke="#9cefd8" stroke-width="4.5"/>
+    <path d="M-22 23C-23 12-22 5-16 0C-9-6 3-6 7 1C12 10 0 18-7 16 M-32 96C-28 90-25 84-23 79" stroke="#78cfbb" stroke-width="3.8"/>
+  </g>
+</svg>
